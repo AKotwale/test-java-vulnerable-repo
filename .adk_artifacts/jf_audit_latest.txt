@@ -1,0 +1,25 @@
+[
+  {
+    "dependency": "com.fasterxml.jackson.core:jackson-databind",
+    "groupId": "com.fasterxml.jackson.core",
+    "artifactId": "jackson-databind",
+    "current_version": "2.9.8",
+    "fixed_version": "2.9.9",
+    "fixed_candidates": [
+      "2.6.7.3",
+      "2.6.7.4",
+      "2.6.7.5",
+      "2.7.9.6",
+      "2.7.9.7"
+    ],
+    "highest_severity": "Critical",
+    "cves": [
+      "CVE-2019-12086",
+      "CVE-2019-12384",
+      "CVE-2019-12814",
+      "CVE-2019-14379",
+      "CVE-2019-14439"
+    ],
+    "summary": "com.fasterxml.jackson.core:jackson-databind 2.9.8 -> 2.9.9"
+  }
+]
