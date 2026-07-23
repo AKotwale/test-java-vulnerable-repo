@@ -1,0 +1,60 @@
+[
+  {
+    "dependency": "com.fasterxml.jackson.core:jackson-databind",
+    "groupId": "com.fasterxml.jackson.core",
+    "artifactId": "jackson-databind",
+    "current_version": "2.9.6",
+    "fixed_version": "2.9.7",
+    "fixed_candidates": [
+      "2.6.7.3",
+      "2.6.7.4",
+      "2.6.7.5",
+      "2.7.9.5",
+      "2.7.9.6"
+    ],
+    "highest_severity": "Critical",
+    "cves": [
+      "CVE-2018-14718",
+      "CVE-2018-14719",
+      "CVE-2018-14720",
+      "CVE-2018-14721",
+      "CVE-2018-19360"
+    ],
+    "summary": "com.fasterxml.jackson.core:jackson-databind 2.9.6 -> 2.9.7"
+  },
+  {
+    "dependency": "commons-io:commons-io",
+    "groupId": "commons-io",
+    "artifactId": "commons-io",
+    "current_version": "2.7",
+    "fixed_version": "2.14.0",
+    "fixed_candidates": [
+      "2.14.0"
+    ],
+    "highest_severity": "High",
+    "cves": [
+      "CVE-2024-47554"
+    ],
+    "summary": "commons-io:commons-io 2.7 -> 2.14.0"
+  },
+  {
+    "dependency": "org.apache.commons:commons-compress",
+    "groupId": "org.apache.commons",
+    "artifactId": "commons-compress",
+    "current_version": "1.19",
+    "fixed_version": "1.21",
+    "fixed_candidates": [
+      "1.21",
+      "1.26.0"
+    ],
+    "highest_severity": "High",
+    "cves": [
+      "CVE-2021-35515",
+      "CVE-2021-35516",
+      "CVE-2021-35517",
+      "CVE-2021-36090",
+      "CVE-2024-25710"
+    ],
+    "summary": "org.apache.commons:commons-compress 1.19 -> 1.21"
+  }
+]
