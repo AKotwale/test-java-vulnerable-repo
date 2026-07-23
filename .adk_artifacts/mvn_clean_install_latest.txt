@@ -1,0 +1,51 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m----------------< [0;36mcom.sample:java-vulnerability-sample[0;1m >----------------[m
+[[1;34mINFO[m] [1mBuilding java-vulnerability-sample 1.0.0[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-clean-plugin:2.5:clean[m [1m(default-clean)[m @ [36mjava-vulnerability-sample[0;1m ---[m
+[[1;34mINFO[m] Deleting /tmp/adk-scan-b8cb5de0-7abf-4e3e-8-u5719zhm/target
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:resources[m [1m(default-resources)[m @ [36mjava-vulnerability-sample[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] skip non existing resourceDirectory /tmp/adk-scan-b8cb5de0-7abf-4e3e-8-u5719zhm/src/main/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.1:compile[m [1m(default-compile)[m @ [36mjava-vulnerability-sample[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 1 source file to /tmp/adk-scan-b8cb5de0-7abf-4e3e-8-u5719zhm/target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:testResources[m [1m(default-testResources)[m @ [36mjava-vulnerability-sample[0;1m ---[m
+[[1;33mWARNING[m] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[[1;34mINFO[m] skip non existing resourceDirectory /tmp/adk-scan-b8cb5de0-7abf-4e3e-8-u5719zhm/src/test/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.1:testCompile[m [1m(default-testCompile)[m @ [36mjava-vulnerability-sample[0;1m ---[m
+[[1;34mINFO[m] Changes detected - recompiling the module!
+[[1;33mWARNING[m] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[[1;34mINFO[m] Compiling 2 source files to /tmp/adk-scan-b8cb5de0-7abf-4e3e-8-u5719zhm/target/test-classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-surefire-plugin:2.12.4:test[m [1m(default-test)[m @ [36mjava-vulnerability-sample[0;1m ---[m
+[[1;34mINFO[m] Surefire report directory: /tmp/adk-scan-b8cb5de0-7abf-4e3e-8-u5719zhm/target/surefire-reports
+
+-------------------------------------------------------
+ T E S T S
+-------------------------------------------------------
+
+Results :
+
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-jar-plugin:2.4:jar[m [1m(default-jar)[m @ [36mjava-vulnerability-sample[0;1m ---[m
+[[1;34mINFO[m] Building jar: /tmp/adk-scan-b8cb5de0-7abf-4e3e-8-u5719zhm/target/java-vulnerability-sample-1.0.0.jar
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-install-plugin:2.4:install[m [1m(default-install)[m @ [36mjava-vulnerability-sample[0;1m ---[m
+[[1;34mINFO[m] Installing /tmp/adk-scan-b8cb5de0-7abf-4e3e-8-u5719zhm/target/java-vulnerability-sample-1.0.0.jar to /root/.m2/repository/com/sample/java-vulnerability-sample/1.0.0/java-vulnerability-sample-1.0.0.jar
+[[1;34mINFO[m] Installing /tmp/adk-scan-b8cb5de0-7abf-4e3e-8-u5719zhm/pom.xml to /root/.m2/repository/com/sample/java-vulnerability-sample/1.0.0/java-vulnerability-sample-1.0.0.pom
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;32mBUILD SUCCESS[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  4.099 s
+[[1;34mINFO[m] Finished at: 2026-07-23T15:06:28Z
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
